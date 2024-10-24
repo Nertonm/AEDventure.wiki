@@ -5,7 +5,7 @@
 
 ### **Tile e Tamanho**
 - **Tamanho do Tile**: 64x64 pixels
-- **Tamanho do Jogador**: 64x64 pixels
+- **Tamanho do Jogador**: 128x128 pixels
 
 ### **Objetos**
 - **player**: Ponto de geração inicial do jogador no mapa.
