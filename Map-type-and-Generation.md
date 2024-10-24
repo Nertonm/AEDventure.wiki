@@ -1,6 +1,7 @@
 # **AEDventure Wiki** 🌽
 
 ### **O mapa precisa estar em tmx!!**
+**A ultima linha do mapa deve ser prenchida com boundary para lidar com a colisão do mapa**
 
 ### **Tile e Tamanho**
 - **Tamanho do Tile**: 64x64 pixels
